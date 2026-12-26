@@ -1,0 +1,1623 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CrispyCorner</title>
+    <link rel="apple-touch-icon" sizes="180x180" href="img/logo.png">
+    <link rel="icon" type="image/jpg" sizes="32x32" href="img/logo.png">
+    <link rel="icon" type="image/jpg" sizes="16x16" href="img/logo.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
+    <link rel="stylesheet" href="css/aos.css" />
+    <link rel="stylesheet" href="css/swiper8.min.css">
+    <link rel="stylesheet" href="css/slick.css" />
+    <link rel="stylesheet" href="css/slick-theme.css" />
+    <script
+      src="https://kit.fontawesome.com/8562e9c476.js"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/bootstrap-datepicker.min.css" />
+    <link rel="stylesheet" href="css/odometer-theme-default.css" />
+    <link rel="stylesheet" href="css/nice-select.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/store.js"></script>
+    <script>
+      window.ga =
+        window.ga ||
+        function () {
+          (ga.q = ga.q || []).push(arguments);
+        };
+      ga.l = +new Date();
+      ga("create", "UA-105392568-1", "auto");
+      ga("send", "pageview");
+    </script>
+  </head>
+  <body class="home-st1">
+    <canvas class="banner_canvas" id="canvas_banner"></canvas>
+ 
+    <div class="page-wrapper" id="smooth-wrapper">
+      
+      <!-- header-area-start -->
+      <header class="header-wrap style3">
+        <div class="header-top">
+          <div class="container">
+            <div class="close-header-top xl-none">
+              <button type="button"><i class="fa-solid fa-x"></i></button>
+            </div>
+            <div class="row align-items-center">
+              <div class="col-xl-10 col-lg-12">
+                <div class="header-top-left">
+                  <div class="contact-item">
+                    <i class="fa-regular fa-clock"></i>
+                    <p>Mon - Sun[8:00am - 10:00pm]</p>
+                  </div>
+                  <div class="contact-item">
+                    <i class="fa-solid fa-phone-volume"></i>
+                    <a href="tel:13454567877">800-323-4567</a>
+                  </div>
+                  <div class="contact-item">
+                    <i class="fa-solid fa-ticket"></i>
+                    <p>
+                      Discount 0ff <strong>25%</strong> only for
+                      <span>Burger Item</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-2 col-lg-12">
+                <div class="header-top-right">
+                  <div class="select-lang">
+                    <div
+                      class="navbar-option-item navbar-language dropdown language-option"
+                    >
+                      <button
+                        class="dropdown-toggle"
+                        type="button"
+                        data-bs-toggle="dropdown"
+                        aria-haspopup="true"
+                        aria-expanded="false"
+                      >
+                        <span class="lang-name"></span>
+                      </button>
+                      <div class="dropdown-menu language-dropdown-menu">
+                        <a class="dropdown-item" href="#">
+                          <img src="img/uk.png" alt="flag" />
+                          English
+                        </a>
+                        <a class="dropdown-item" href="#">
+                          <img src="img/china.png" alt="flag" />
+                          简体中文
+                        </a>
+                        <a class="dropdown-item" href="#">
+                          <img src="img/uae.png" alt="flag" />
+                          العربيّة
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="select-currency">
+                    <select>
+                      <option value="1">USD</option>
+                      <option value="2">GBP</option>
+                      <option value="3">YEN</option>
+                    </select>
+                  </div>
+                </div>
+                <a href="reservation.html" class="btn style1 xl-none"
+                  >Make Reservation <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="container">
+          <div class="header-bottom">
+            <div class="row align-items-center">
+              <div class="col-xl-3 col-lg-6 col-md-6 col-5">
+                <a href="index.html" class="logo">
+                  <img class="logo-dark" src="img/logo.png" alt="Image" />
+                </a>
+              </div>
+              <div class="col-xl-6 col-lg-6 col-md-6 col-7">
+                <div class="main-menu-wrap">
+                  <div class="menu-close xl-none">
+                    <a href="javascript:void(0)"
+                      ><i class="fa-solid fa-x"></i
+                    ></a>
+                  </div>
+                  <div id="menu">
+                    <ul class="main-menu list-style">
+                      <li>
+                        <a href="index.html">Home</a>
+                      </li>
+                      <li>
+                        <a href="menu.html">Menu</a>
+                      </li>
+                      <li class="has-children">
+                        <a href="#">Pages</a>
+                        <ul class="sub-menu list-style">
+                          <li><a href="about.html">About us</a></li>
+                          <li><a href="service.html">Our Service</a></li>
+                          <li><a href="History.html">Our History</a></li>
+                          <li><a href="gallery.html">Gallery</a></li>
+                          <li><a href="faq.html">FAQ</a></li>
+                          <li class="has-children">
+                            <a href="#">User</a>
+                            <ul class="sub-menu list-style">
+                              <li>
+                                <a href="login.html">Login</a>
+                              </li>
+                              <li>
+                                <a href="register.html">Register</a>
+                              </li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </li>
+                      <li>
+                        <a href="blog.html">Blog</a>
+                      </li>
+                      <li>
+                        <a href="contact.html">Contact</a>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mobile-bar-wrap">
+                  <a href="cart.html" class="shopcart xl-none">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    
+                  </a>
+                  <div class="mobile-top-bar xl-none">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                  </div>
+                  <div class="mobile-menu xl-none">
+                    <a href="javascript:void(0)"><i class="bx bx-menu"></i></a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-xl-3 lg-none">
+                <div class="header-bottom-right">
+                  <a href="cart.html" class="shopcart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    
+                  </a>
+                  <a href="reservation.html" class="btn style1"
+                  >Make Reservation <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+      <!-- header-area-end -->
+     
+     <!-- banner -->
+     <section class="sb-banner sb-banner-sm sb-banner-color">
+        <div class="bread-shapes">
+            <span class="b-shape-1 item-bounce"><img src="img/5.png" alt=""></span>
+            <span class="b-shape-2"><img src="img/6.png" alt=""></span>
+            <span class="b-shape-3"><img src="img/7.png" alt=""></span>
+            <span class="b-shape-4"><img src="img/9.png" alt=""></span>
+            <span class="b-shape-5"><img src="img/18.png" alt=""></span>
+            <span class="b-shape-6 item-animateOne"><img src="img/7.png" alt=""></span>
+        </div>
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <!-- main title -->
+              <div class="main-title-frame">
+                <div class="main-title text-center">
+                  <span class="sb-suptitle mb-30">Our Menu</span>
+                  <h1 class="sb-h1 mb-30">There is no <span>love</span> more sincere <br> than the love of <span>food</span>.</h1>
+                  <p class="sb-text sb-text-lg mb-30">Consectetur numquam poro nemo veniam<br>eligendi rem adipisci quo modi.</p>
+                  <ul class="breadcrumbs">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="#.">Our Menu</a></li>
+                  </ul>
+                </div>
+              </div>
+              <!-- main title end -->
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- banner end -->
+
+      <section class="menu-section section-padding">
+        <div class="container position-relative">
+          <div
+          class="section-head-st1 text-center col-lg-6 mx-auto mb-50"
+        >
+            <div class="icon">
+              <img src="img/section-head-st1.png" alt="" class="img-contain" />
+            </div>
+            <h2 class="section-head-title tz-sub-tilte tz-sub-anim tx-subTitle">OUR Menu</h2>
+            <div class="section-head-content tz-sub-tilte tz-sub-anim">Just Choose From The Best</div>
+          </div>
+        <div class="menu-main-carousel-area wow fadeInUp slow">
+        <div class="menu-main-thumb-nav">
+        <div class="menu-main-thumb-item menu-main-thumb-black">
+        <div class="menu-main-thumb-inner">
+        <img src="img/menu-2.png" alt="menu">
+        <p>PIZZA</p>
+        </div>
+        </div>
+        <div class="menu-main-thumb-item menu-main-thumb-black">
+        <div class="menu-main-thumb-inner">
+        <img src="img/menu-1.png" alt="menu">
+        <p>BURGER</p>
+        </div>
+        </div>
+        <div class="menu-main-thumb-item menu-main-thumb-black">
+        <div class="menu-main-thumb-inner">
+        <img src="img/menu-3.png" alt="menu">
+        <p>SANDWITCH</p>
+        </div>
+        </div>
+        <div class="menu-main-thumb-item menu-main-thumb-black">
+        <div class="menu-main-thumb-inner">
+        <img src="img/menu-4.png" alt="menu">
+        <p>SHAKE</p>
+        </div>
+        </div>
+        <div class="menu-main-thumb-item menu-main-thumb-black">
+        <div class="menu-main-thumb-inner">
+        <img src="img/menu-5.png" alt="menu">
+        <p>ICE-CREAME</p>
+        </div>
+        </div>
+        <div class="menu-main-thumb-item menu-main-thumb-black">
+        <div class="menu-main-thumb-inner">
+        <img src="img/menu-6.png" alt="menu">
+        <p>DESSERT</p>
+        </div>
+        </div>
+        </div>
+        <div class="menu-main-details-for">
+        <div class="menu-main-details-item">
+        <div class="receipe-grid receipe-grid-three">
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        
+          <div class="receipe-image">
+            <img src="img/pizza-receipe-1.png" alt="receipe" class="shop-item-image">
+            </div>
+        <div class="receipe-content">
+          <div class="receipe-info">
+         <h3 class="shop-item-title">Pepperoni Pizza</h3>
+        <h4 class="shop-item-price">₦4.00</h4>
+        </div>
+       <a href="#" class="buy receipe-cart">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Beefka Pizza</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Chicken Pizza</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Avocado Pizza</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Vegan Pizza</h3>
+        <h4 class="shop-item-price">₦7.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Meat Pizza</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Ball Pizza</h3>
+        <h4 class="shop-item-price">₦9.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Green Pizza</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+         <h3 class="shop-item-title">Pepperoni Pizza</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+         <h3 class="shop-item-title">Pepperoni Pizza</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <div class="receipe-cart">
+      <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Beefka Pizza</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/pizza-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Chicken Pizza</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        <div class="text-center">
+         <a href="pro" class="btn load-more-btn style1">
+        <span class="load-more-text">Load More</span>
+        <span class="load-more-icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+        </a>
+        </div>
+        </div>
+        <div class="menu-main-details-item">
+        <div class="receipe-grid receipe-grid-three">
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Pepperoni Burger</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Beefka Burger</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Chicken Burger</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Avocado Burger</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Vegan Burger</h3>
+        <h4 class="shop-item-price">₦7.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Meat Burger</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-7.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Ball Burger</h3>
+        <h4 class="shop-item-price">₦9.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-8.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Green Burger</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-9.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Pepperoni Burger</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Pepperoni Burger</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Beefka Burger</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/burger-receipe-8.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Chicken Burger</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        <div class="text-center">
+         <a href="pro" class="btn load-more-btn style1">
+        <span class="load-more-text">Load More</span>
+        <span class="load-more-icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+        </a>
+        </div>
+        </div>
+        <div class="menu-main-details-item">
+        <div class="receipe-grid receipe-grid-three">
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Pepperoni Sandwitch</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Beefka Sandwitch</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Chicken Sandwitch</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Avocado Sandwitch</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Vegan Sandwitch</h3>
+        <h4 class="shop-item-price">₦7.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Meat Sandwitch</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-7.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Ball Sandwitch</h3>
+        <h4 class="shop-item-price">₦9.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-8.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Green Sandwitch</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-9.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Pepperoni Sandwitch</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Pepperoni Sandwitch</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Beefka Sandwitch</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/sandwitch-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Chicken Sandwitch</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        <div class="text-center">
+         <a href="pro" class="btn load-more-btn style1">
+        <span class="load-more-text">Load More</span>
+        <span class="load-more-icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+        </a>
+        </div>
+        </div>
+        <div class="menu-main-details-item">
+        <div class="receipe-grid receipe-grid-three">
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Strawberry Shake</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Cream Shake</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Cherry Venilla</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Fruty Pebble</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Oreo Shake</h3>
+        <h4 class="shop-item-price">₦7.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Banana Shake</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-7.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Italiano Shake</h3>
+        <h4 class="shop-item-price">₦9.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-8.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Green Cream</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-9.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Cappuccino Shake</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Cherry Shake</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Strawberry Shake</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/shake-receipe-7.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Cherry Venilla</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        <div class="text-center">
+         <a href="pro" class="btn load-more-btn style1">
+        <span class="load-more-text">Load More</span>
+        <span class="load-more-icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+        </a>
+        </div>
+        </div>
+        <div class="menu-main-details-item">
+        <div class="receipe-grid receipe-grid-three">
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Italiano Icecream</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Creamy Icecream</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Chocolate Layer</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Regular Cream</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Light Flavour</h3>
+        <h4 class="shop-item-price">₦7.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">French Icecream</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-7.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Creamy Icecream</h3>
+        <h4 class="shop-item-price">₦9.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-8.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Milk Flavour</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-9.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Perfect Pear</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Italiano Icecream</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">French Icecream</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/icecream-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Light Icecream</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        <div class="text-center">
+         <a href="pro" class="btn load-more-btn style1">
+        <span class="load-more-text">Load More</span>
+        <span class="load-more-icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+        </a>
+        </div>
+        </div>
+        <div class="menu-main-details-item">
+        <div class="receipe-grid receipe-grid-three">
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-1.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Frozen</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-2.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Decadent</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Zesty</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-4.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Luscious</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-5.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Creamy</h3>
+        <h4 class="shop-item-price">₦7.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Oreo Mixed</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-7.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Zesty</h3>
+        <h4 class="shop-item-price">₦9.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-8.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Luscious</h3>
+        <h4 class="shop-item-price">₦8.45</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-9.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Creamy</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-3.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Oreo Mixed</h3>
+        <h4 class="shop-item-price">₦4.59</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-6.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Frozen</h3>
+        <h4 class="shop-item-price">₦5.12</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        <div class="receipe-item receipe-item-black pb-30 receipe-grid-item">
+        <div class="receipe-item-inner">
+        <div class="receipe-image">
+        <img src="img/dessert-receipe-8.png" alt="receipe" class="shop-item-image">
+        </div>
+        <div class="receipe-content">
+        <div class="receipe-info">
+        <h3 class="shop-item-title">Creamy</h3>
+        <h4 class="shop-item-price">₦6.57</h4>
+        </div>
+        <a href="#" class="buy receipe-cart"  type="button">
+          <i class="fa-solid fa-basket-shopping"></i>
+          </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        <div class="text-center">
+         <a href="pro" class="btn load-more-btn style1">
+        <span class="load-more-text">Load More</span>
+        <span class="load-more-icon"><i class="fa-solid fa-arrows-rotate"></i></span>
+        </a>
+        </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        </section>
+        
+        
+       <!-- Footer Start -->
+         <footer class="footer-wrap style-one position-relative index-1 pt-130">
+          <img src="img/shape-1.webp" alt="Image" class="footer-shape position-absolute top-0 moveHorizontal">
+          <div class="footer-top">
+            <div class="footer-illustration"></div>
+            <div class="running-cycle"><div></div></div>
+              <div class="container">
+                  <div class="row align-items-center">
+                      <div class="col-xxl-6 col-xl-6 col-lg-5 col-md-4">
+                          <a href="index.html" class="logo">
+                            <img src="img/logo.png" alt="Logo">
+                          </a>
+                      </div>
+                      <div class="col-xxl-5 offset-xxl-1 col-xl-6 col-lg-7 col-md-8 ps-xxl-4">
+                          <div class="footer-widget">
+                              <h2 class="text-white mb-20">Our Newsletter</h2>
+                              <form action="#" class="subscribe-form position-relative">
+                                  <input type="email" placeholder="Your Email" class="w-100 h-60 text-white border-0">
+                                  <button type="submit" class="border-0 btn style1 text-white fw-bold position-absolute transition">Subscribe</button>
+                              </form>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+          </div>
+          <div class="container">
+              <div class="footer-widget-wrapper d-flex flex-wrap pb-30">
+
+                <div class="footer-widget position-relative mb-30">
+                  <h3 class="footer-widget-title fw-semibold text-white">Social Media</h3>
+                  <p class="text-white footer-widget-text">Financial experts support or help you to to find out which way you can raise your funds more.</p>
+                  <ul class="social-profile style-one list-unstyle">
+                    <li><a href="#" class="ficon icon--facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                    <li><a href="#" class="ficon icon--twitter"><i class="fa-brands fa-x-twitter"></i></a></li>
+                    <li><a href="#" class="ficon icon--linkedin"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                    <li><a href="#" class="ficon icon--instagram"><i class="fa-brands fa-instagram"></i></a></li>
+                  </ul>
+              </div>
+
+                  <div class="footer-widget position-relative mb-30">
+                      <h3 class="footer-widget-title fw-semibold text-white">Quick Link</h3>
+                      <ul class="footer-menu list-unstyle">
+                          <li><a href="my-account.html">View Account</a></li>
+                          <li><a href="track-order.html">Track Your Order</a></li>
+                          <li><a href="shop-left-sidebar.html">Offer</a></li>
+                          <li><a href="shop-left-sidebar.html">Promotions</a></li>
+                          <li><a href="testimonials.html">Customer Reviews</a></li>
+                      </ul>
+                  </div>
+                  <div class="footer-widget position-relative mb-30">
+                      <h3 class="footer-widget-title fw-semibold text-white">Company Link</h3>
+                      <ul class="footer-menu list-unstyle">
+                          <li><a href="about.html">About Us</a></li>
+                          <li><a href="shop-left-sidebar.html">Shop</a></li>
+                          <li><a href="contact-us.html">Help Center</a></li>
+                          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                          <li><a href="terms-conditions.html">Terms & Conditions</a></li>
+                      </ul>
+                  </div>
+              
+                  <div class="footer-widget position-relative mb-30">
+                      <h3 class="footer-widget-title fw-semibold text-white">Contacts</h3>
+                      <ul class="contact-info list-unstyle">
+                          <li class="position-relative fs-xxl-18"><span class="position-absolute start-0 "><img src="img/phone.png"  alt="Image"></span><a href="tel:8002162020">(800) 216 2020</a></li>
+                          <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img src="img/mail.png" alt="Image"></span><a href="mailto:CrispyCorner@gmail.com">CrispyCorner@gmail.com</a></li>
+                          <li class="position-relative fs-xxl-18"><span class="position-absolute start-0"><img src="img/map.png" alt="Image"></span>12th Block-A, Ribonstreet, Australia</li>
+                      </ul>
+                  </div>
+              </div>
+          </div>
+          <div class="footer-bottom">
+              <div class="container">
+                  <div class="row align-items-center">
+                      <div class="col-md-12">
+                          <p class="copyright-text text-white mb-0"><i class="fa-regular fa-copyright"></i><span class="text_primary fw-semibold">CrispyCorner</span> is proudly owned by <a href="#" class="link style-two">Blaqcoder</a></p>
+                      </div>
+                      
+                  </div>
+              </div>
+          </div>
+      </footer>
+      <!-- Footer End -->
+
+    <button class="mad-back-to-top animated mad-inview zoomIn" id="backtotop"><span class="icon"><svg xmlns="http://www.w3.org/2000/svg" id="OBJECTS" viewBox="0 0 13.68 11.11" class="svg replaced-svg"><defs><style>.cls-1{fill:#010300;}</style></defs><title>arrow_right</title><path class="cls-1" d="M.43,10c.51-.75,1-1.51,1.45-2.28a4,4,0,0,0,.61-2.35A5.14,5.14,0,0,0,1.37,3.19c-.27-.35-.56-.7-.85-1L.41,2,.35,2l0,0L.25,1.82a1.58,1.58,0,0,1-.18-.51C0,1.17,0,1,0,.9S0,.76,0,.68A.93.93,0,0,1,0,.49V.43A.63.63,0,0,1,.22.13.47.47,0,0,1,.34.06.6.6,0,0,1,.65,0a.61.61,0,0,1,.41.22l0,.05L1.16.4.88.09a48.33,48.33,0,0,0,6,2.06A46.35,46.35,0,0,1,13,4.32a1.13,1.13,0,0,1,0,2.05l-.07,0C11,7.34,9,8.25,7,9.07a40.79,40.79,0,0,1-6.23,2,.53.53,0,0,1-.42-.95A40.78,40.78,0,0,1,6.06,6.9c2-.93,4-1.78,6-2.6L12,6.38a56.59,56.59,0,0,0-5.7-2.61c-2-.83-4-1.61-5.91-2.63L.08.83l0,.08,0,0a.59.59,0,0,0,.39.21.56.56,0,0,0,.31-.06L1,1A.53.53,0,0,0,1.1.85a.52.52,0,0,0,0-.1h0v0c0-.07,0,0,0,0V.83a2.27,2.27,0,0,0,0,.28c0,.07.05.2,0,.14l0,0,0,0,.05.07.11.14c.29.36.58.74.86,1.12a6.29,6.29,0,0,1,1.24,2.7,4.93,4.93,0,0,1-.72,2.91C2.29,9,1.79,9.83,1.3,10.61A.52.52,0,0,1,.42,10Z"></path></svg></span></button>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/bootstrap-datepicker.min.js"></script>
+    <script src="js/jquery.nice-select.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script src="js/TextPlugin.js"></script>
+    <script src="js/SplitText.min.js"></script>
+    <script src="js/simpleParallax.min.js"></script>
+    <script src="js/appear.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="js/odometer.js"></script>
+    <script src="js/swiper8-bundle.min.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/smoke.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/section-heading-animation.js"></script>
+    <!-- Home Page Animation Js -->
+  
+  </body>
+</html>

@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Checkout | Crispy Corner</title>
+    <link rel="icon" type="image/png" href="img/logo.png" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <script src="https://kit.fontawesome.com/8562e9c476.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      window.ga =
+        window.ga ||
+        function () {
+          (ga.q = ga.q || []).push(arguments);
+        };
+      ga.l = +new Date();
+      ga("create", "UA-105392568-1", "auto");
+      ga("send", "pageview");
+    </script>
+  </head>
+  <body class="home-st1">
+    <canvas class="banner_canvas" id="canvas_banner"></canvas>
+    <div class="page-wrapper" id="smooth-wrapper">
+      <header class="header-wrap style3">
+        <div class="container">
+          <div class="header-bottom">
+            <div class="row align-items-center">
+              <div class="col-xl-3 col-lg-3 col-md-4 col-5">
+                <a href="index.html" class="logo">
+                  <img class="logo-dark" src="img/logo.png" alt="Crispy Corner" />
+                </a>
+              </div>
+              <div class="col-xl-6 col-lg-6 col-md-4 col-2">
+                <div class="main-menu-wrap">
+                  <div class="menu-close xl-none">
+                    <a href="javascript:void(0)" aria-label="Close menu"><i class="fa-solid fa-x"></i></a>
+                  </div>
+                  <div id="menu">
+                    <ul class="main-menu list-style">
+                      <li><a href="index.html">Home</a></li>
+                      <li><a href="menu.html">Menu</a></li>
+                      <li><a href="about.html">About</a></li>
+                      <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mobile-bar-wrap">
+                  <div class="mobile-menu xl-none"><a href="javascript:void(0)" aria-label="Open menu"><i class="fa-solid fa-bars"></i></a></div>
+                </div>
+              </div>
+              <div class="col-xl-3 col-lg-3 col-md-4 col-5">
+                <div class="header-bottom-right checkout-header-actions">
+                  <a class="shopcart" href="cart.html" aria-label="Shopping cart">
+                    <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+                    <span class="cart-count" hidden></span>
+                  </a>
+                  <a href="reservation.html" class="btn style1">Reserve a table</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <section class="sb-banner sb-banner-sm sb-banner-color checkout-page-banner">
+        <div class="bread-shapes">
+          <span class="b-shape-1 item-bounce"><img src="img/5.png" alt="" /></span>
+          <span class="b-shape-2"><img src="img/6.png" alt="" /></span>
+          <span class="b-shape-3"><img src="img/7.png" alt="" /></span>
+          <span class="b-shape-4"><img src="img/9.png" alt="" /></span>
+          <span class="b-shape-5"><img src="img/18.png" alt="" /></span>
+        </div>
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="main-title-frame">
+                <div class="main-title text-center">
+                  <span class="sb-suptitle mb-30">Almost there</span>
+                  <h1 class="sb-h1 mb-30">Make it a <span>delicious</span> day.</h1>
+                  <p class="sb-text sb-text-lg mb-30">Share a few details and we’ll get your order ready.</p>
+                  <ul class="breadcrumbs">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                    <li><span>Checkout</span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <main class="cart-page-section checkout-page-section">
+        <div class="container">
+          <div class="cart-page-heading checkout-page-heading">
+            <div>
+              <span class="cart-page-kicker">CHECKOUT</span>
+              <h2>Complete your order</h2>
+              <p>Tell us how to reach you and where to bring the good stuff.</p>
+            </div>
+            <a class="cart-continue-link" href="cart.html">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+              Back to cart
+            </a>
+          </div>
+
+          <div class="checkout-empty" hidden>
+            <span class="cart-empty-icon" aria-hidden="true"><i class="fa-solid fa-basket-shopping"></i></span>
+            <h2>Your cart is empty</h2>
+            <p>Add your favorites from the menu before checking out.</p>
+            <a class="cart-empty-link" href="menu.html">Explore the menu</a>
+          </div>
+
+          <div class="checkout-layout" hidden>
+            <form class="checkout-form" id="checkout-form">
+              <section class="checkout-card" aria-labelledby="checkout-contact-title">
+                <div class="checkout-section-heading">
+                  <span class="checkout-step">01</span>
+                  <div>
+                    <h3 id="checkout-contact-title">Contact details</h3>
+                    <p>So we can keep you updated on your order.</p>
+                  </div>
+                </div>
+                <div class="checkout-fields checkout-fields-two">
+                  <div class="checkout-field checkout-field-full">
+                    <label for="checkout-name">Full name</label>
+                    <input id="checkout-name" type="text" autocomplete="name" placeholder="Your name" required />
+                  </div>
+                  <div class="checkout-field">
+                    <label for="checkout-email">Email address</label>
+                    <input id="checkout-email" type="email" autocomplete="email" placeholder="you@example.com" required />
+                  </div>
+                  <div class="checkout-field">
+                    <label for="checkout-phone">Phone number</label>
+                    <input id="checkout-phone" type="tel" autocomplete="tel" placeholder="Your phone number" required />
+                  </div>
+                </div>
+              </section>
+
+              <section class="checkout-card" aria-labelledby="checkout-fulfillment-title">
+                <div class="checkout-section-heading">
+                  <span class="checkout-step">02</span>
+                  <div>
+                    <h3 id="checkout-fulfillment-title">Delivery or pickup?</h3>
+                    <p>Choose the easiest way to enjoy your meal.</p>
+                  </div>
+                </div>
+                <fieldset class="checkout-fieldset">
+                  <legend class="visually-hidden">Choose delivery or pickup</legend>
+                  <div class="checkout-options">
+                    <label class="checkout-choice">
+                      <input type="radio" name="fulfillment" value="delivery" checked />
+                      <span class="checkout-choice-copy">
+                        <i class="fa-solid fa-motorcycle" aria-hidden="true"></i>
+                        <strong>Delivery</strong>
+                        <small>Bring it to my address</small>
+                      </span>
+                    </label>
+                    <label class="checkout-choice">
+                      <input type="radio" name="fulfillment" value="pickup" />
+                      <span class="checkout-choice-copy">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                        <strong>Pickup</strong>
+                        <small>I’ll collect my order</small>
+                      </span>
+                    </label>
+                  </div>
+                </fieldset>
+                <div class="checkout-address-fields" id="checkout-address-fields">
+                  <div class="checkout-field checkout-field-full">
+                    <label for="checkout-address">Street address</label>
+                    <input id="checkout-address" type="text" autocomplete="street-address" placeholder="House number and street" required />
+                  </div>
+                  <div class="checkout-fields checkout-fields-two">
+                    <div class="checkout-field">
+                      <label for="checkout-city">City or town</label>
+                      <input id="checkout-city" type="text" autocomplete="address-level2" placeholder="Your city" required />
+                    </div>
+                    <div class="checkout-field">
+                      <label for="checkout-postcode">Postcode <span>(optional)</span></label>
+                      <input id="checkout-postcode" type="text" autocomplete="postal-code" placeholder="Postcode" />
+                    </div>
+                  </div>
+                </div>
+              </section>
+
+              <section class="checkout-card" aria-labelledby="checkout-payment-title">
+                <div class="checkout-section-heading">
+                  <span class="checkout-step">03</span>
+                  <div>
+                    <h3 id="checkout-payment-title">Payment preference</h3>
+                    <p>Tap a method. Credit card details are requested only when selected.</p>
+                  </div>
+                </div>
+                <fieldset class="checkout-payment-fieldset">
+                  <legend class="checkout-payment-legend">Choose a payment method</legend>
+                  <div class="checkout-payment-methods">
+                    <label class="checkout-payment-option">
+                      <input type="radio" name="payment" value="cash-on-delivery" checked />
+                      <span class="checkout-payment-option-copy">
+                        <i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i>
+                        <strong>Cash on delivery</strong>
+                        <small>Pay when your order arrives</small>
+                      </span>
+                    </label>
+                    <label class="checkout-payment-option">
+                      <input type="radio" name="payment" value="credit-card" />
+                      <span class="checkout-payment-option-copy">
+                        <i class="fa-regular fa-credit-card" aria-hidden="true"></i>
+                        <strong>Credit card</strong>
+                        <small>Use a debit or credit card</small>
+                      </span>
+                    </label>
+                    <label class="checkout-payment-option">
+                      <input type="radio" name="payment" value="apple-pay" />
+                      <span class="checkout-payment-option-copy">
+                        <i class="fa-brands fa-apple-pay" aria-hidden="true"></i>
+                        <strong>Apple Pay</strong>
+                        <small>Pay with Apple Pay</small>
+                      </span>
+                    </label>
+                    <label class="checkout-payment-option">
+                      <input type="radio" name="payment" value="pay-on-pickup" />
+                      <span class="checkout-payment-option-copy">
+                        <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+                        <strong>Pay on pickup</strong>
+                        <small>Pay when you collect</small>
+                      </span>
+                    </label>
+                  </div>
+                </fieldset>
+                <div class="checkout-card-fields" id="checkout-card-fields" hidden>
+                  <p class="checkout-card-demo-note" id="checkout-card-demo-note">
+                    Demo only: card details stay in this form and are not sent or stored. Connect a payment provider before accepting real payments.
+                  </p>
+                  <div class="checkout-fields checkout-fields-two">
+                    <div class="checkout-field checkout-field-full">
+                      <label for="checkout-card-name">Name on card</label>
+                      <input id="checkout-card-name" type="text" autocomplete="cc-name" placeholder="Name as it appears on your card" />
+                    </div>
+                    <div class="checkout-field checkout-field-full">
+                      <label for="checkout-card-number">Card number</label>
+                      <input id="checkout-card-number" type="text" inputmode="numeric" autocomplete="cc-number" placeholder="1234 5678 9012 3456" maxlength="23" pattern="[0-9 ]{13,23}" aria-describedby="checkout-card-demo-note" />
+                    </div>
+                    <div class="checkout-field">
+                      <label for="checkout-card-expiry">Expiry date</label>
+                      <input id="checkout-card-expiry" type="text" inputmode="numeric" autocomplete="cc-exp" placeholder="MM/YY" maxlength="5" pattern="(0[1-9]|1[0-2])/[0-9]{2}" />
+                    </div>
+                    <div class="checkout-field">
+                      <label for="checkout-card-cvc">Security code</label>
+                      <input id="checkout-card-cvc" type="password" inputmode="numeric" autocomplete="cc-csc" placeholder="CVV" maxlength="4" pattern="[0-9]{3,4}" />
+                    </div>
+                  </div>
+                </div>
+                <div class="checkout-apple-panel" id="checkout-apple-panel" hidden>
+                  <i class="fa-brands fa-apple checkout-apple-mark" aria-hidden="true"></i>
+                  <p>Use Face ID or Touch ID to pay instantly with Apple Pay.</p>
+                  <button class="checkout-apple-pay-button" id="checkout-apple-pay-button" type="button">
+                    <span><i class="fa-brands fa-apple" aria-hidden="true"></i> Pay with Apple Pay</span>
+                    <span class="checkout-apple-arrow" aria-hidden="true">
+                      <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </span>
+                  </button>
+                  <small class="checkout-apple-demo-note">Demo only: Apple Pay is not connected, and no payment will be taken.</small>
+                </div>
+                <div class="checkout-field checkout-notes-field">
+                  <label for="checkout-notes">Order notes <span>(optional)</span></label>
+                  <textarea id="checkout-notes" rows="3" placeholder="Anything we should know?"></textarea>
+                </div>
+              </section>
+
+              <p class="checkout-feedback" role="status" hidden></p>
+              <button class="btn style1 checkout-submit" type="submit">
+                Confirm order
+                <i class="fa-solid fa-arrow-right-long" aria-hidden="true"></i>
+              </button>
+              <p class="checkout-disclaimer">This checkout is a front-end demo. Your details are not sent to a restaurant.</p>
+            </form>
+
+            <aside class="cart-summary checkout-summary" aria-labelledby="checkout-summary-title">
+              <div class="cart-summary-heading">
+                <span class="cart-page-kicker">YOUR SELECTION</span>
+                <h2 id="checkout-summary-title">Order summary</h2>
+              </div>
+              <div class="checkout-order-items" id="checkout-order-items" aria-live="polite"></div>
+              <section class="checkout-promo" aria-labelledby="checkout-promo-title">
+                <div class="checkout-promo-heading">
+                  <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                  <strong id="checkout-promo-title">Have a promo code?</strong>
+                </div>
+                <label class="visually-hidden" for="checkout-promo-code">Promo code</label>
+                <div class="checkout-promo-entry">
+                  <input id="checkout-promo-code" type="text" autocomplete="off" placeholder="Enter code" aria-describedby="checkout-promo-feedback" />
+                  <button id="checkout-promo-apply" type="button">Apply</button>
+                </div>
+                <p class="checkout-promo-feedback" id="checkout-promo-feedback" role="status" aria-live="polite" hidden></p>
+              </section>
+              <div class="cart-summary-line">
+                <span>Items</span>
+                <span id="checkout-item-count">0 items</span>
+              </div>
+              <div class="cart-summary-line checkout-delivery-line">
+                <span>Delivery</span>
+                <span>Confirmed by restaurant</span>
+              </div>
+              <div class="cart-summary-total">
+                <span>Food total</span>
+                <strong class="cart-total-price" id="checkout-total">₦0.00</strong>
+              </div>
+              <p class="cart-summary-note">Delivery fees, if applicable, will be confirmed by the restaurant. The total shown here is for food only.</p>
+              <a class="checkout-edit-cart" href="cart.html">Edit your cart</a>
+            </aside>
+          </div>
+        </div>
+      </main>
+
+      <footer class="checkout-footer">
+        <div class="container">
+          <a href="index.html" class="logo"><img src="img/logo.png" alt="Crispy Corner" /></a>
+          <p>Fresh favorites, made with care at Crispy Corner.</p>
+          <a href="contact.html">Need help? Contact us</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/bootstrap-datepicker.min.js"></script>
+    <script src="js/jquery.nice-select.js"></script>
+    <script src="js/scrollreveal.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="js/ScrollTrigger.min.js"></script>
+    <script src="js/TextPlugin.js"></script>
+    <script src="js/SplitText.min.js"></script>
+    <script src="js/simpleParallax.min.js"></script>
+    <script src="js/appear.js"></script>
+    <script src="js/odometer.js"></script>
+    <script src="js/swiper8-bundle.min.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/smoke.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/checkout.js"></script>
+  </body>
+</html>
